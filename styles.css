@@ -22,13 +22,13 @@ body {
 
 .key {
   /*CSS variables */
-  height: calc(var(--width) * 4 );
+  height: calc(var(--width) * 4);
   width: var(--width);
 }
 .white{ 
     --width: 100px;
     background-color: white;
-    border: 1px solid #333;    
+    border: 3px solid #221048;    
 }
 
 .black{
@@ -40,8 +40,9 @@ body {
 }
 
 .white.active {
-    background-color: #ccc;
+    background-color: #eecbf1;
 }
-.blacl.active {
-    background-color: #333;
+.black.active {
+    background-color: #7a2c89;
 }
+
